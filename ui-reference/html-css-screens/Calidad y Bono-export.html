@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans%3Awght%40200..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      *, ::before, ::after {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+      }
+    </style>
+
+    <style>
+      body {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    </style>
+  </head>
+  <body style="background-color: #F4F6F8">
+    <div
+      data-pencil-name="Calidad y Bono"
+      style="align-items: flex-start; background-color: #F4F6F8; box-sizing: border-box; display: flex; flex-direction: column; gap: 0px; height: 844px; justify-content: flex-start; overflow: hidden; width: 390px"
+    >
+      <div
+        data-pencil-name="Status Bar"
+        style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 62px; justify-content: space-between; padding: 0px 22px; width: 390px"
+      >
+        <div
+          data-pencil-name="Time"
+          style='box-sizing: border-box; color: #17293D; font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 15px; font-style: normal; font-weight: 700; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+        >
+          9:41
+        </div>
+        <div
+          data-pencil-name="Status Icons"
+          style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 5px; height: fit-content; justify-content: flex-start; width: fit-content"
+        >
+          <svg
+            data-pencil-name="Signal Icon"
+            viewBox="0 0 17 17"
+            preserveAspectRatio="xMidYMid meet"
+            data-icon-name="signal"
+            data-icon-set="lucide"
+            xmlns="http://www.w3.org/2000/svg"
+            style="box-sizing: border-box; flex-shrink: 0; height: 17px; overflow: visible; width: 17px"
+          >
+            <path
+              d="M15.419 2.142q-.17 .049-.316 .186-.145 .137-.195 .307-.033 .121-.033 5.865 0 5.744 .033 5.865 .071 .257 .282 .394 .212 .133 .457 .108 .249-.025 .436-.212 .153-.154 .187-.357 .033-.137 .033-5.798 0-5.661-.033-5.798-.034-.203-.187-.357-.121-.137-.307-.187-.187-.05-.357-.016zM11.932 4.98q-.22 .017-.381 .179-.162 .162-.195 .382-.034 .137-.034 4.395 0 4.258 .034 4.362 .033 .22 .186 .357 .241 .237 .561 .212 .323-.025 .51-.299l.033-.033q.054-.067 .071-.237 .016-.203 .033-.971v-7.786l-.05-.116q-.104-.258-.307-.374-.203-.12-.461-.071zM8.313 7.819q-.307 .104-.46 .374l-.05 .104v6.001l.033 .116q.104 .258 .357 .395 .12 .049 .307 .049 .187 0 .307-.049 .253-.137 .357-.395l.033-.116v-6.001l-.049-.104q-.121-.22-.341-.324-.104-.05-.274-.058-.17-.008-.22 .008zM4.794 10.642q-.17 .049-.316 .186-.145 .137-.195 .308-.033 .12-.033 1.626 0 1.503 .033 1.603 .071 .257 .282 .394 .212 .133 .457 .108 .249-.025 .436-.212 .153-.154 .187-.357 .033-.137 .033-1.548 0-1.411-.033-1.548-.034-.203-.187-.357-.121-.137-.307-.187-.187-.05-.357-.016zM1.307 13.48q-.286 .034-.464 .283-.179 .245-.113 .535 .034 .22 .187 .357 .204 .203 .511 .203 .17 0 .29-.049 .253-.121 .345-.357 .095-.241 .037-.486-.058-.249-.282-.39-.22-.145-.511-.096z"
+              fill="#17293d"
+            />
+          </svg>
+          <svg
+            data-pencil-name="Wifi Icon"
+            viewBox="0 0 17 17"
+            preserveAspectRatio="xMidYMid meet"
+            data-icon-name="wifi"
+            data-icon-set="lucide"
+            xmlns="http://www.w3.org/2000/svg"
+            style="box-sizing: border-box; flex-shrink: 0; height: 17px; overflow: visible; width: 17px"
+          >
+            <path
+              d="M8.039 2.855q-1.917 .071-3.714 .777-1.793 .701-3.254 1.979-.22 .187-.291 .332-.066 .141-.066 .295 0 .307 .212 .511 .211 .203 .535 .186 .154 0 .253-.05 .104-.049 .378-.273 .494-.407 .917-.698 2.021-1.357 4.462-1.602 2.44-.249 4.702 .635 1.461 .594 2.735 1.665 .274 .224 .374 .273 .104 .05 .257 .05 .324 .017 .536-.186 .211-.204 .211-.511 0-.154-.07-.295-.067-.145-.287-.332-1.701-1.481-3.876-2.195-1.511-.511-2.993-.561l-.477-.016q-.116 0-.544 .016zM7.923 6.392q-1.158 .087-2.262 .518-1.104 .432-2.042 1.183-.253 .204-.456 .407-.204 .203-.237 .291-.087 .149-.087 .319 0 .17 .075 .324 .078 .153 .24 .257 .162 .1 .332 .116 .171 .017 .303-.041 .137-.058 .307-.212 1.258-1.174 2.823-1.565 1.564-.39 3.092-.016 1.531 .373 2.706 1.428 .324 .274 .465 .348 .145 .075 .332 .058 .186-.016 .34-.116 .154-.104 .228-.245 .079-.145 .079-.332 0-.191-.079-.332-.074-.145-.473-.494-.398-.348-.793-.606-1.104-.73-2.345-1.05-1.24-.323-2.548-.24zM7.956 9.961q-.664 .087-1.257 .357-.407 .187-.818 .502-.407 .316-.494 .519-.133 .307 0 .598 .137 .286 .461 .39 .357 .099 .714-.224 .834-.764 1.938-.764 1.104 0 1.938 .764 .357 .323 .731 .224 .307-.104 .44-.39 .137-.291 .004-.598-.087-.203-.498-.519-.407-.315-.814-.502-.527-.253-1.158-.345-.626-.095-1.187-.012zM8.38 13.48q-.22 .034-.39 .204-.254 .257-.187 .614 .066 .357 .39 .511 .12 .049 .307 .049 .307 0 .511-.203 .153-.154 .186-.357 .067-.373-.191-.627-.253-.257-.626-.191z"
+              fill="#17293d"
+            />
+          </svg>
+          <svg
+            data-pencil-name="Battery Icon"
+            viewBox="0 0 17 17"
+            preserveAspectRatio="xMidYMid meet"
+            data-icon-name="battery-full"
+            data-icon-set="lucide"
+            xmlns="http://www.w3.org/2000/svg"
+            style="box-sizing: border-box; flex-shrink: 0; height: 17px; overflow: visible; width: 17px"
+          >
+            <path
+              d="M2.399 3.586q-.681 .153-1.133 .656-.448 .502-.536 1.199-.033 .187-.033 3.059 0 2.872 .033 3.059 .034 .373 .204 .714 .187 .394 .535 .685 .349 .286 .793 .423l.187 .066 8.616-.016q.664 0 .768-.034 .593-.17 .992-.568 .402-.403 .573-.996 .033-.104 .033-.577l.016-2.756-.016-2.756q0-.473-.033-.577-.154-.593-.557-.992-.398-.402-.975-.572l-.17-.05h-8.484q-.68 .016-.813 .033zM11.613 5.014q.253 .12 .373 .373l.05 .121v5.984l-.05 .121q-.17 .336-.527 .407-.12 .033-4.37 .033-4.25 0-4.379-.025-.124-.025-.211-.067-.083-.045-.171-.137-.083-.095-.137-.195l-.049-.12v-6.018l.049-.12q.071-.154 .204-.262 .137-.112 .307-.129 .12-.033 4.453-.016h4.337zM4.08 6.392q-.154 .033-.291 .161-.132 .129-.203 .283-.033 .083-.033 .303v1.361 1.361q0 .22 .033 .303 .104 .258 .357 .395 .12 .049 .307 .049 .187 0 .307-.049 .253-.137 .357-.395 .033-.083 .033-.303v-1.361-1.361q0-.22-.033-.303-.104-.241-.344-.366-.237-.128-.49-.078zM6.919 6.392q-.17 .049-.316 .186-.145 .137-.195 .307-.033 .121-.033 1.627 0 1.503 .033 1.603 .071 .257 .282 .394 .212 .133 .457 .108 .249-.025 .436-.212 .153-.154 .187-.357 .033-.137 .033-1.548 0-1.411-.033-1.548-.034-.203-.187-.357-.121-.137-.307-.187-.187-.05-.357-.016zM9.741 6.392q-.137 .033-.266 .137-.124 .099-.186 .22-.058 .12-.075 .386-.017 .261-.017 1.365 0 1.104 .017 1.37 .017 .261 .066 .381 .054 .083 .146 .171 .095 .083 .195 .137 .29 .132 .585 0 .299-.137 .386-.444 .033-.1 .033-1.615 0-1.515-.033-1.615-.071-.219-.241-.348-.17-.129-.39-.145-.137-.017-.22 0zM15.419 6.392q-.17 .049-.316 .186-.145 .137-.195 .307-.033 .121-.033 1.627 0 1.503 .033 1.603 .071 .257 .282 .394 .212 .133 .457 .108 .249-.025 .436-.212 .153-.154 .187-.357 .033-.137 .033-1.548 0-1.411-.033-1.548-.034-.203-.187-.357-.121-.137-.307-.187-.187-.05-.357-.016z"
+              fill="#17293d"
+            />
+          </svg>
+        </div>
+      </div>
+      <div
+        data-pencil-name="Header"
+        style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 12px; height: fit-content; justify-content: flex-start; padding: 0px 18px; width: 390px"
+      >
+        <div
+          data-pencil-name="Back Button"
+          style="align-items: center; background-color: #FFFFFF; border-radius: 22px; box-shadow: 0px 2px 10px #0B1A2B1F; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 44px; justify-content: center; width: 44px"
+        >
+          <svg
+            data-pencil-name="Back Icon"
+            viewBox="0 0 20 20"
+            preserveAspectRatio="xMidYMid meet"
+            data-icon-name="arrow-left"
+            data-icon-set="lucide"
+            xmlns="http://www.w3.org/2000/svg"
+            style="box-sizing: border-box; flex-shrink: 0; height: 20px; overflow: visible; width: 20px"
+          >
+            <path
+              d="M9.858 3.359q-.136 .02-.239 .074-.097 .048-3.11 3.051-3.008 2.998-3.067 3.096-.161 .259-.102 .581 .039 .137 .098 .249 .063 .108 3.081 3.111l2.402 2.397q.537 .522 .737 .664 .122 .078 .283 .078h.059q.342 0 .601-.259 .161-.161 .21-.4 .048-.239-.03-.459-.039-.122-.371-.459-.332-.342-1.948-1.963-2.261-2.261-2.261-2.28 0-.02 4.898-.02h4.301q.64 0 .757-.049 .122-.053 .24-.17 .122-.122 .19-.269 .073-.151 .073-.332 0-.181-.058-.342-.142-.278-.42-.42l-.122-.058h-4.922q-4.937 0-4.937-.02 0-.019 2.261-2.28 1.616-1.621 1.948-1.958 .332-.342 .371-.464 .098-.298-.005-.576-.097-.283-.346-.43-.249-.151-.572-.093z"
+              fill="#17293d"
+            />
+          </svg>
+        </div>
+        <div
+          data-pencil-name="Title Block"
+          style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 1px; height: fit-content; justify-content: flex-start"
+        >
+          <div
+            data-pencil-name="Eyebrow"
+            style='box-sizing: border-box; color: #6E7E8E; font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 10px; font-style: normal; font-weight: 700; letter-spacing: 0.9px; line-height: normal; text-align: left; white-space: nowrap'
+          >
+            RECICLADOR
+          </div>
+          <div
+            data-pencil-name="Screen Title"
+            style='box-sizing: border-box; color: #17293D; font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 22px; font-style: normal; font-weight: 800; letter-spacing: -0.4px; line-height: normal; text-align: left; white-space: nowrap'
+          >
+            Calidad y Bono
+          </div>
+        </div>
+        <div
+          data-pencil-name="Avatar Button"
+          style="align-items: center; background-color: #E9EEF6; border-radius: 19px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 38px; justify-content: center; width: 38px"
+        >
+          <svg
+            data-pencil-name="Avatar Icon"
+            viewBox="0 0 19 19"
+            preserveAspectRatio="xMidYMid meet"
+            data-icon-name="user"
+            data-icon-set="lucide"
+            xmlns="http://www.w3.org/2000/svg"
+            style="box-sizing: border-box; flex-shrink: 0; height: 19px; overflow: visible; width: 19px"
+          >
+            <path
+              d="M8.948 1.633q-1.099 .153-1.939 .839-.835 .682-1.215 1.689-.246 .663-.246 1.387 0 .38 .056 .686 .06 .302 .19 .664 .208 .626 .635 1.15 .432 .52 .979 .863 .496 .306 .997 .441 .506 .129 1.095 .129 .306 0 .492-.018 .19-.019 .478-.079 .816-.209 1.498-.756 .686-.552 1.085-1.331 .265-.534 .362-1.197 .037-.19 .037-.552 0-.362-.037-.552-.134-.891-.631-1.633-.491-.742-1.271-1.215-.589-.362-1.331-.497-.209-.037-.617-.046-.408-.009-.617 .028zM9.764 3.191q.552 .037 1.063 .39 .515 .353 .788 .895 .279 .538 .251 1.197-.028 .654-.39 1.169-.209 .32-.515 .561-.301 .237-.626 .367-.264 .079-.39 .106-.12 .028-.445 .028-.325 0-.45-.028-.121-.027-.385-.106-.533-.19-.923-.636-.39-.445-.543-.997-.148-.626 .019-1.234 .171-.608 .617-1.044 .45-.44 1.076-.612 .116-.037 .334-.065 .218-.028 .292-.009zM6.573 11.133q-1.308 .19-2.24 1.122-.743 .743-1.026 1.786-.097 .325-.116 .599-.018 .273-.018 1.113v1.044l.056 .153q.078 .13 .19 .246 .287 .264 .686 .199 .399-.065 .571-.427l.055-.134 .019-1.081q.019-.84 .037-1.048 .019-.209 .098-.474 .19-.514 .635-.923 .445-.408 .997-.561 .209-.056 .729-.074 .524-.019 2.254-.019 1.73 0 2.25 .019 .524 .018 .733 .074 .57 .153 1.025 .585 .459 .426 .626 .974 .079 .227 .088 .44 .01 .209 .028 1.007l.019 1.081 .055 .134q.172 .362 .571 .427 .399 .065 .686-.199 .112-.116 .191-.246l.055-.153v-1.044q0-.84-.018-1.113-.019-.274-.116-.599-.112-.436-.32-.835-.362-.705-1.002-1.224-.636-.524-1.392-.733l-.06-.019q-.228-.079-.399-.097-.209-.019-.761-.019l-2.185-.018q-2.792 0-3.001 .037z"
+              fill="#3c5872"
+            />
+          </svg>
+        </div>
+      </div>
+      <div
+        data-pencil-name="Body"
+        style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 20px; justify-content: flex-start; padding: 8px 18px 0px 18px; width: 100%"
+      >
+        <div
+          data-pencil-name="Lot Card"
+          style="align-items: flex-start; background-color: #16324E; border-radius: 20px; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 12px; height: fit-content; justify-content: flex-start; padding: 20px 18px; width: 100%"
+        >
+          <div
+            data-pencil-name="Lot Meta"
+            style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: fit-content; justify-content: space-between; width: 100%"
+          >
+            <div
+              data-pencil-name="Lot Eyebrow"
+              style='box-sizing: border-box; color: #9FB6CD; font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 10px; font-style: normal; font-weight: 700; letter-spacing: 1px; line-height: normal; text-align: left; white-space: nowrap'
+            >
+              LOTE REGISTRADO
+            </div>
+            <div
+              data-pencil-name="Pet Badge"
+              style="align-items: flex-start; background-color: #FFFFFF1F; border-radius: 6px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: fit-content; justify-content: flex-start; padding: 4px 9px; width: fit-content"
+            >
+              <div
+                data-pencil-name="Pet Badge Label"
+                style='box-sizing: border-box; color: #FFFFFF; font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 10.5px; font-style: normal; font-weight: 700; letter-spacing: 0.5px; line-height: normal; text-align: left; white-space: nowrap'
+              >
+                PET
+              </div>
+            </div>
+          </div>
+          <div
+            data-pencil-name="Lot Title"
+            style='box-sizing: border-box; color: #FFFFFF; font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 23px; font-style: normal; font-weight: 800; letter-spacing: -0.4px; line-height: normal; text-align: left; white-space: nowrap'
+          >
+            Lote #1234 - 15kg
+          </div>
+          <div
+            data-pencil-name="Lot Location"
+            style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 6px; height: fit-content; justify-content: flex-start; width: fit-content"
+          >
+            <svg
+              data-pencil-name="Location Icon"
+              viewBox="0 0 14 14"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="map-pin"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              style="box-sizing: border-box; flex-shrink: 0; height: 14px; overflow: visible; width: 14px"
+            >
+              <path
+                d="M6.72 .602q-.81 .027-1.569 .314-.755 .287-1.412 .807-.198 .153-.485 .447-.287 .294-.441 .489-.42 .574-.673 1.176-.25 .602-.349 1.316-.041 .239-.034 .68 .007 .441 .034 .694 .14 .882 .561 1.791 .505 1.077 1.449 2.276 .947 1.197 2.191 2.318 .225 .195 .321 .273 .099 .075 .198 .116 .222 .113 .489 .113 .267 0 .489-.113 .113-.041 .195-.102 .085-.065 .311-.26 .964-.868 1.791-1.832 .827-.967 1.374-1.866 .755-1.272 .984-2.427 .233-1.155-.061-2.29-.352-1.357-1.357-2.365-.366-.38-.745-.643-.376-.266-.838-.465-1.121-.516-2.423-.447zM7.602 1.791q.673 .099 1.281 .42 .609 .322 1.084 .828 .687 .714 .953 1.661 .267 .943 .082 1.907-.348 1.723-2.266 3.92-.321 .366-1.001 1.039-.68 .67-.735 .67-.055 0-.735-.67-.68-.673-1.001-1.039-1.791-2.057-2.212-3.708-.085-.321-.113-.694-.027-.373 0-.694 .072-.67 .349-1.292 .28-.625 .759-1.114 .516-.547 1.203-.875 .687-.332 1.442-.386 .127-.014 .448 0 .321 .013 .462 .027zM6.747 3.514q-.742 .085-1.288 .574-.571 .502-.742 1.261-.041 .154-.041 .421 0 .263 .027 .434 .113 .728 .632 1.257 .448 .462 1.063 .626 .616 .161 1.224-.007 .609-.171 1.06-.632 .502-.533 .629-1.244 .013-.171 .013-.434 0-.267-.041-.407-.171-.773-.741-1.275-.465-.407-1.067-.533-.154-.028-.379-.041-.222-.014-.349 0zM7.267 4.703q.294 .058 .547 .308 .181 .184 .263 .372 .085 .188 .085 .441 0 .533-.393 .882-.321 .294-.769 .294-.448 0-.769-.294-.448-.407-.379-1.008 .013-.209 .095-.369 .086-.164 .253-.332 .171-.167 .352-.243 .181-.078 .434-.078 .168 0 .281 .027z"
+                fill="#a9c0d6"
+              />
+            </svg>
+            <div
+              data-pencil-name="Location Text"
+              style='box-sizing: border-box; color: #A9C0D6; font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 12.5px; font-style: normal; font-weight: 500; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+            >
+              Punto de Acopio · Centro
+            </div>
+          </div>
+        </div>
+        <div
+          data-pencil-name="Quality Section"
+          style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 5px; height: fit-content; justify-content: flex-start; padding: 4px 0px 0px 0px; width: 100%"
+        >
+          <div
+            data-pencil-name="Quality Title"
+            style='box-sizing: border-box; color: #17293D; font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 20px; font-style: normal; font-weight: 800; letter-spacing: -0.4px; line-height: normal; text-align: left; white-space: nowrap'
+          >
+            ¿Cómo está el material?
+          </div>
+          <div
+            data-pencil-name="Quality Subtitle"
+            style='box-sizing: border-box; color: #6E7E8E; font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 13px; font-style: normal; font-weight: 500; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+          >
+            Selecciona el grado de calidad del lote.
+          </div>
+        </div>
+        <div
+          data-pencil-name="Grade Options"
+          style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 12px; height: fit-content; justify-content: flex-start; width: 100%"
+        >
+          <div
+            data-pencil-name="Grado A"
+            style="align-items: center; background-color: #1C6B4B; border-radius: 14px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 13px; height: 88px; justify-content: flex-start; padding: 0px 16px; width: 100%"
+          >
+            <svg
+              data-pencil-name="Grade Icon"
+              viewBox="0 0 23 23"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="leaf"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              style="box-sizing: border-box; flex-shrink: 0; height: 23px; overflow: visible; width: 23px"
+            >
+              <path
+                d="M18.031 .988q-.276 .045-.438 .186-.045 .067-.433 .505-.578 .646-1.039 1.016-.46 .365-1.1 .663-.786 .393-1.926 .702-1.134 .309-3.482 .769-1.078 .208-1.611 .382-.528 .168-1.146 .517-.533 .297-.926 .6-.388 .298-.826 .73-1.746 1.73-2.162 4.189-.134 .803-.067 1.735 .067 .933 .32 1.713l.073 .253-.393 .393q-.573 .573-.943 1.173-.365 .596-.596 1.331-.348 1.039-.37 2.095 0 .275 .011 .359 .011 .079 .056 .219 .096 .157 .23 .298 .349 .32 .831 .241 .483-.078 .691-.516 .045-.096 .056-.197 .012-.107 .034-.359 .045-.596 .112-.972 .073-.382 .231-.797 .28-.713 .808-1.309l.135-.162 .208 .275q1.01 1.359 2.425 2.139 1.416 .781 3.094 .944 .349 .022 .899 .011 .55-.011 .943-.056 2.185-.275 4.083-1.427 1.898-1.151 3.217-2.942 1.325-1.797 1.808-3.936 .141-.551 .174-.944 .034-.393 .056-1.055 .023-1.865-.275-3.487-.297-1.623-1.01-3.252-.118-.303-.405-.898-.286-.601-.359-.691-.157-.252-.438-.376-.275-.129-.55-.062zM18.193 4.161q.483 1.246 .714 2.521 .23 1.275 .252 2.746 0 .691-.062 1.14-.056 .449-.168 .977-.573 2.302-2.302 4.026-1.791 1.791-4.206 2.415-.736 .185-1.679 .207-.505 0-.831-.022-.32-.023-.758-.14-.595-.135-1.185-.422-.584-.292-1.067-.679-.275-.23-.702-.691-.427-.46-.427-.528 0-.073 .388-.185 .393-.118 .898-.23 .854-.185 1.578-.449 .725-.264 1.528-.68 1.864-.921 2.852-1.886 .23-.208 .309-.377 .084-.174 .084-.404 0-.393-.252-.657-.253-.264-.646-.286-.253-.023-.416 .061-.157 .079-.432 .309-.505 .461-1.073 .831-.561 .365-1.37 .753-1.241 .601-2.482 .898-.876 .185-1.381 .371l-.09 .045q-.23 .09-.275 .078-.045-.011-.067-.151l-.028-.068q-.113-.55-.113-1.241 0-.55 .068-.853 .23-1.494 1.139-2.667 .91-1.174 2.263-1.747 .371-.163 .702-.241 .337-.079 1.236-.264 2.594-.528 3.824-.893 1.235-.371 2.139-.842 .91-.472 1.6-1.14 .208-.163 .231-.112 .022 .044 .207 .477z"
+                fill="#ffffff"
+              />
+            </svg>
+            <div
+              data-pencil-name="Grade Text"
+              style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 3px; height: fit-content; justify-content: flex-start"
+            >
+              <div
+                data-pencil-name="Grade Name"
+                style='box-sizing: border-box; color: #FFFFFF; font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 16.5px; font-style: normal; font-weight: 800; letter-spacing: -0.2px; line-height: normal; text-align: left; white-space: nowrap'
+              >
+                Grado A
+              </div>
+              <div
+                data-pencil-name="Grade Detail"
+                style='box-sizing: border-box; color: #BCDCC9; font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 12.5px; font-style: normal; font-weight: 500; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+              >
+                Limpio y listo para transformar
+              </div>
+            </div>
+            <svg
+              data-pencil-name="Grade Action"
+              viewBox="0 0 21 21"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="circle-check"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              style="box-sizing: border-box; flex-shrink: 0; height: 21px; overflow: visible; width: 21px"
+            >
+              <path
+                d="M10.039 .902q-1.744 .062-3.343 .759-1.595 .692-2.856 1.902-1.256 1.205-2.015 2.779-.733 1.512-.902 3.235-.041 .292-.041 .923 0 .631 .041 .923 .169 1.723 .902 3.235 .99 2.102 2.846 3.507 1.861 1.405 4.127 1.805 .8 .148 1.702 .148 1.133 0 2.148-.231 1.021-.23 2.031-.712 1.891-.928 3.245-2.553 1.353-1.626 1.882-3.666 .44-1.677 .271-3.379-.169-1.702-.902-3.255-.882-1.805-2.43-3.128-1.544-1.323-3.471-1.912-1.513-.462-3.235-.38zM11.49 2.686q1.615 .211 2.989 1.021 1.374 .81 2.343 2.112 1.24 1.656 1.512 3.82 .021 .251 .021 .861 0 .61-.021 .861-.21 1.744-1.082 3.194-.871 1.446-2.302 2.436-.712 .502-1.574 .841-.861 .333-1.784 .461-.379 .062-1.092 .062-.713 0-1.092-.062-1.615-.231-2.938-1.031-1.323-.799-2.292-2.081-1.24-1.656-1.512-3.82-.02-.251-.02-.861 0-.61 .02-.861 .21-1.682 1.005-3.077 .8-1.394 2.148-2.384 .815-.61 1.81-1.004 1-.4 1.989-.488l.38-.041q.143-.02 .712 0 .569 .021 .78 .041zM12.915 7.895q-.103 .042-.19 .077-.082 .031-1.594 1.538l-1.492 1.492-.61-.605q-.4-.399-.544-.507-.19-.169-.297-.21-.103-.041-.292-.041-.19 0-.252 .02-.061 .021-.148 .062-.272 .148-.421 .4-.061 .128-.061 .379v.021q0 .21 .051 .317 .056 .103 .267 .334 .143 .169 .733 .758l.061 .062q.631 .631 .831 .82 .2 .185 .302 .231 .211 .103 .441 .082 .231-.02 .421-.149 .107-.082 1.933-1.907 1.302-1.302 1.574-1.594 .276-.298 .317-.405 .144-.416-.087-.785-.23-.369-.671-.39-.19-.02-.272 0z"
+                fill="#ffffff"
+              />
+            </svg>
+          </div>
+          <div
+            data-pencil-name="Grado B - Limpieza"
+            style="align-items: center; background-color: #E9BB2C; border-radius: 14px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 13px; height: 88px; justify-content: flex-start; padding: 0px 16px; width: 100%"
+          >
+            <svg
+              data-pencil-name="Grade Icon"
+              viewBox="0 0 23 23"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="droplets"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              style="box-sizing: border-box; flex-shrink: 0; height: 23px; overflow: visible; width: 23px"
+            >
+              <path
+                d="M13.224 1.954q-.185 .045-.382 .185-.191 .141-.264 .292-.067 .146-.157 .511-.326 1.404-1.129 2.786-.163 .23-.196 .393-.034 .157-.011 .365 .073 .348 .336 .567 .264 .213 .629 .213 .371 0 .624-.23 .185-.18 .617-.988l.141-.231 .09 .186q.415 .876 1.106 1.797 .803 1.055 1.954 2.021 .758 .646 1.196 1.151 1.084 1.241 1.314 2.622 .045 .298 .056 .759 .011 .46-.034 .78-.163 1.449-1.061 2.667-1.218 1.657-3.24 2.185-1.151 .303-2.37 .084-1.218-.219-2.206-.887-.326-.231-.758-.624-.259-.202-.399-.269-.135-.073-.376-.073-.242 0-.399 .067-.348 .186-.489 .534-.134 .342 .006 .685 .067 .185 .343 .438 .6 .601 1.392 1.072 .792 .472 1.601 .702 .617 .18 1.134 .264 .516 .079 1.14 .079 .943 0 1.769-.197 .831-.196 1.678-.629 1.635-.808 2.701-2.257 1.073-1.449 1.399-3.24 .112-.668 .101-1.426-.012-.758-.174-1.382-.551-2.459-2.965-4.464-.713-.595-1.196-1.123-.483-.533-.921-1.196-.966-1.449-1.382-3.083-.134-.505-.179-.601-.141-.275-.444-.421-.297-.151-.595-.084zM6.531 4.138q-.298 .073-.506 .276-.112 .117-.174 .235-.056 .113-.123 .365-.276 1.174-1.062 2.162-.252 .343-.848 .854-1.241 1.055-1.679 2.364-.297 .898-.174 1.948 .129 1.045 .657 1.893 .551 .943 1.46 1.544 .91 .595 1.966 .758 .252 .022 .702 .022 .449 0 .679-.045 1.286-.207 2.285-1.022 1.006-.819 1.466-2.015 .55-1.449 .157-2.864-.387-1.415-1.628-2.493-.646-.579-1.005-1-.354-.427-.629-1.05-.253-.483-.416-1.101-.067-.275-.14-.393-.157-.23-.438-.353-.275-.13-.55-.085zM6.901 7.889q.388 .596 1.033 1.174 .691 .668 .955 .966 .264 .297 .427 .595 .23 .483 .252 1.05 .023 .562-.174 1.067-.196 .505-.556 .921-.353 .415-.786 .646-.713 .387-1.477 .353-.758-.033-1.42-.471-.556-.365-.904-.938-.343-.578-.388-1.224-.067-.736 .197-1.32 .264-.589 .91-1.14 1.173-1.033 1.678-1.841 .068-.113 .09-.09z"
+                fill="#3b3006"
+              />
+            </svg>
+            <div
+              data-pencil-name="Grade Text"
+              style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 3px; height: fit-content; justify-content: flex-start"
+            >
+              <div
+                data-pencil-name="Grade Name"
+                style='box-sizing: border-box; color: #3B3006; font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 16.5px; font-style: normal; font-weight: 800; letter-spacing: -0.2px; line-height: normal; text-align: left; white-space: nowrap'
+              >
+                Grado B - Limpieza
+              </div>
+              <div
+                data-pencil-name="Grade Detail"
+                style='box-sizing: border-box; color: #6E5C14; font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 12.5px; font-style: normal; font-weight: 500; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+              >
+                Requiere limpieza adicional
+              </div>
+            </div>
+            <svg
+              data-pencil-name="Grade Action"
+              viewBox="0 0 21 21"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="chevron-right"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              style="box-sizing: border-box; flex-shrink: 0; height: 21px; overflow: visible; width: 21px"
+            >
+              <path
+                d="M7.644 4.409q-.379 .128-.569 .462-.061 .128-.061 .379 0 .251 .061 .379 .067 .123 2.436 2.497l2.373 2.374-2.373 2.374q-2.369 2.374-2.436 2.502-.061 .123-.061 .354 0 .23 .051 .358 .056 .123 .2 .272 .149 .144 .272 .2 .128 .051 .359 .051 .23 0 .364-.071 .138-.077 2.855-2.795 2.723-2.722 2.794-2.855 .077-.139 .077-.39 0-.251-.066-.374-.062-.128-2.789-2.861l-2.164-2.143q-.502-.503-.692-.626-.149-.107-.297-.107h-.062q-.21 0-.272 .02z"
+                fill="#3b3006"
+              />
+            </svg>
+          </div>
+          <div
+            data-pencil-name="Rechazado"
+            style="align-items: center; background-color: #C9202E; border-radius: 14px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 13px; height: 88px; justify-content: flex-start; padding: 0px 16px; width: 100%"
+          >
+            <svg
+              data-pencil-name="Grade Icon"
+              viewBox="0 0 23 23"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="circle-x"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              style="box-sizing: border-box; flex-shrink: 0; height: 23px; overflow: visible; width: 23px"
+            >
+              <path
+                d="M10.995 .988q-1.91 .068-3.661 .831-1.747 .758-3.128 2.084-1.376 1.319-2.207 3.043-.803 1.657-.988 3.543-.045 .32-.045 1.011 0 .691 .045 1.011 .185 1.886 .988 3.543 1.084 2.302 3.117 3.841 2.038 1.538 4.52 1.976 .876 .163 1.864 .163 1.241 0 2.353-.252 1.117-.253 2.223-.781 2.073-1.016 3.555-2.796 1.482-1.78 2.061-4.015 .483-1.836 .297-3.701-.185-1.864-.988-3.565-.966-1.977-2.662-3.426-1.69-1.448-3.801-2.094-1.657-.506-3.543-.416zM12.584 2.942q1.769 .231 3.273 1.118 1.505 .887 2.567 2.313 1.359 1.814 1.656 4.184 .023 .275 .023 .943 0 .668-.023 .943-.23 1.91-1.185 3.499-.954 1.583-2.521 2.667-.78 .55-1.724 .921-.943 .365-1.954 .505-.415 .068-1.196 .068-.78 0-1.196-.068-1.769-.252-3.218-1.128-1.448-.876-2.51-2.28-1.358-1.814-1.656-4.184-.023-.275-.023-.943 0-.668 .023-.943 .23-1.842 1.101-3.37 .876-1.527 2.352-2.611 .893-.668 1.983-1.1 1.094-.438 2.178-.534l.416-.045q.157-.022 .78 0 .624 .023 .854 .045zM8.372 7.704q-.415 .14-.623 .505-.067 .141-.067 .416 0 .275 .078 .416 .085 .134 1.236 1.308l1.145 1.151-1.145 1.151q-1.151 1.174-1.236 1.314-.078 .135-.078 .388 0 .252 .056 .393 .062 .134 .219 .297 .163 .157 .297 .219 .141 .056 .393 .056 .253 0 .388-.078 .14-.084 1.314-1.236l1.151-1.145 1.151 1.145q1.174 1.152 1.309 1.236 .14 .078 .393 .078 .252 0 .387-.056 .14-.062 .298-.219 .163-.163 .219-.297 .061-.141 .061-.393 0-.253-.084-.388-.078-.14-1.23-1.314l-1.123-1.151 1.123-1.151q1.152-1.174 1.23-1.308 .084-.141 .084-.416 0-.275-.067-.416-.163-.275-.46-.438-.096-.044-.163-.067-.068-.022-.253-.022h-.022q-.231 0-.36 .061-.123 .057-.398 .309-.208 .18-.899 .871l-1.196 1.218-1.151-1.145q-.713-.714-.921-.899-.298-.275-.427-.331-.123-.062-.342-.073-.219-.011-.287 .011z"
+                fill="#ffffff"
+              />
+            </svg>
+            <div
+              data-pencil-name="Grade Text"
+              style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 3px; height: fit-content; justify-content: flex-start"
+            >
+              <div
+                data-pencil-name="Grade Name"
+                style='box-sizing: border-box; color: #FFFFFF; font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 16.5px; font-style: normal; font-weight: 800; letter-spacing: -0.2px; line-height: normal; text-align: left; white-space: nowrap'
+              >
+                Rechazado
+              </div>
+              <div
+                data-pencil-name="Grade Detail"
+                style='box-sizing: border-box; color: #F4C7CB; font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 12.5px; font-style: normal; font-weight: 500; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+              >
+                Material no aprovechable
+              </div>
+            </div>
+            <svg
+              data-pencil-name="Grade Action"
+              viewBox="0 0 21 21"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="chevron-right"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              style="box-sizing: border-box; flex-shrink: 0; height: 21px; overflow: visible; width: 21px"
+            >
+              <path
+                d="M7.644 4.409q-.379 .128-.569 .462-.061 .128-.061 .379 0 .251 .061 .379 .067 .123 2.436 2.497l2.373 2.374-2.373 2.374q-2.369 2.374-2.436 2.502-.061 .123-.061 .354 0 .23 .051 .358 .056 .123 .2 .272 .149 .144 .272 .2 .128 .051 .359 .051 .23 0 .364-.071 .138-.077 2.855-2.795 2.723-2.722 2.794-2.855 .077-.139 .077-.39 0-.251-.066-.374-.062-.128-2.789-2.861l-2.164-2.143q-.502-.503-.692-.626-.149-.107-.297-.107h-.062q-.21 0-.272 .02z"
+                fill="#ffffff"
+              />
+            </svg>
+          </div>
+        </div>
+        <div
+          data-pencil-name="Bonus Card"
+          style="align-items: center; background-color: #FFFFFF; border-radius: 20px; box-shadow: 0px 2px 10px #0B1A2B1F; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 14px; height: fit-content; justify-content: flex-start; padding: 22px 16px; width: 100%"
+        >
+          <div
+            data-pencil-name="Bonus Icon Box"
+            style="align-items: center; background-color: #E4F0E8; border-radius: 16px; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 56px; justify-content: center; width: 56px"
+          >
+            <svg
+              data-pencil-name="Bonus Icon"
+              viewBox="0 0 26 26"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="shield-check"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              style="box-sizing: border-box; flex-shrink: 0; height: 26px; overflow: visible; width: 26px"
+            >
+              <path
+                d="M12.714 1.117q-.647 .051-1.275 .571-.959 .781-1.86 1.302-.895 .52-1.886 .882-.571 .21-1.091 .317-.521 .102-1.245 .153-.444 .025-.679 .133-.362 .127-.704 .413-.337 .285-.489 .647l-.026 .057q-.133 .235-.158 .413-.026 .285-.051 1.117v3.307q0 4.183 .025 4.571 .261 3.072 2.057 5.357 .26 .311 .806 .857 .546 .546 .908 .831 1.714 1.378 4.24 2.368 .857 .337 1.219 .444 .444 .102 .806 .026 .311-.051 .99-.286 2.52-.965 4.234-2.234 .705-.495 1.327-1.124 2.552-2.545 2.863-6.265 .025-.438 .025-4.57 0-4.139-.051-4.374-.133-.596-.59-1.047-.451-.457-1.022-.59-.184-.051-.705-.077-.907-.05-1.79-.336-1.51-.495-2.888-1.435-.495-.336-1.193-.907-.781-.622-1.797-.521zM13.521 3.612q1.193 .965 2.469 1.612 2.26 1.149 4.183 1.276h.393l-.025 8.011q0 .622-.051 .933-.419 2.494-2.12 4.227-1.701 1.727-4.951 2.92l-.394 .159-.336-.102q-4.316-1.586-6.005-4.138-.889-1.327-1.174-3.041-.051-.336-.051-.933l-.025-8.036h.361q1.613-.102 3.435-.895 1.821-.794 3.408-2.095 .311-.26 .362-.26 .051 0 .521 .362zM15.99 9.775q-.127 .051-.235 .096-.102 .038-1.974 1.904l-1.847 1.847-.756-.749q-.495-.495-.673-.628-.234-.21-.368-.261-.127-.05-.362-.05-.234 0-.311 .025-.076 .025-.184 .076-.336 .184-.52 .495-.076 .159-.076 .47v.025q0 .261 .063 .394 .07 .127 .33 .413 .178 .209 .908 .939l.076 .076q.781 .781 1.028 1.016 .248 .228 .375 .285 .26 .127 .546 .102 .285-.025 .52-.184 .134-.102 2.393-2.361 1.613-1.613 1.949-1.975 .343-.368 .394-.501 .177-.514-.108-.971-.286-.457-.832-.483-.235-.025-.336 0z"
+                fill="#2e7d5b"
+              />
+            </svg>
+          </div>
+          <div
+            data-pencil-name="Bonus Text"
+            style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: column; flex: 1 1 0; gap: 6px; height: fit-content; justify-content: flex-start"
+          >
+            <div
+              data-pencil-name="Bonus Title"
+              style='box-sizing: border-box; color: #17293D; font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 16px; font-style: normal; font-weight: 800; letter-spacing: -0.3px; line-height: 20px; text-align: left; width: 100%'
+            >
+              ¡Felicidades! Bono digital de $5.000 generado
+            </div>
+            <div
+              data-pencil-name="Bonus Subtitle"
+              style='box-sizing: border-box; color: #2E7D5B; font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 12.5px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+            >
+              Ya está disponible en Mi bono →
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        data-pencil-name="Tab Bar"
+        style="align-items: flex-start; background-color: #FFFFFF; border-color: #E6EAEE; border-style: solid; border-width: 1px 0px 0px 0px; box-sizing: content-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 0px; height: 81.5px; justify-content: flex-start; margin: -0.5px 0px 0px 0px; padding: 12px 0px 0px 0px; width: 390px"
+      >
+        <div
+          data-pencil-name="Tabs"
+          style="align-items: flex-start; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: fit-content; justify-content: space-around; padding: 0px 26px; width: 100%"
+        >
+          <div
+            data-pencil-name="Tab 1"
+            style="align-items: center; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 4px; height: fit-content; justify-content: flex-start; width: fit-content"
+          >
+            <svg
+              data-pencil-name="Tab Icon"
+              viewBox="0 0 21 21"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="house"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              style="box-sizing: border-box; flex-shrink: 0; height: 21px; overflow: visible; width: 21px"
+            >
+              <path
+                d="M10.228 .902q-.717 .041-1.281 .482-.19 .149-3.318 2.835l-2.414 2.082q-.672 .584-.882 .841-.169 .164-.298 .42v.021q-.123 .23-.189 .461l-.082 .231 .02 8.188q0 .651 .041 .779 .21 .733 .703 1.23 .497 .493 1.23 .703 .128 .041 1.072 .041l5.67 .02 5.67-.02q.944 0 1.072-.041 .733-.21 1.225-.703 .498-.497 .708-1.23 .041-.128 .041-.779l.02-8.188-.082-.231q-.066-.231-.189-.461v-.021q-.128-.256-.277-.42-.21-.257-.882-.82l-5.67-4.871q-.795-.651-1.908-.549zM10.879 2.728q.123 .066 3.179 2.671 3.056 2.604 3.225 2.789l.041 .046q.108 .102 .128 .251 .021 .19 .041 .882v7.455l-.061 .148q-.21 .416-.651 .503-.149 .041-1.472 .041h-1.323v-5.753q0-.589-.041-.8-.02-.148-.107-.312l-.041-.067q-.149-.333-.451-.564-.303-.231-.662-.338-.149-.041-.461-.041h-1.723-1.723q-.312 0-.461 .041-.359 .107-.661 .338-.303 .231-.452 .564l-.041 .067q-.087 .164-.107 .312-.041 .211-.041 .8v5.753h-1.323q-1.323 0-1.471-.041-.441-.087-.652-.503l-.061-.148v-7.496q.02-.672 .061-.882 .021-.149 .129-.231l.082-.087q.128-.123 3.127-2.697 3.004-2.573 3.133-2.655 .169-.129 .41-.139 .241-.01 .43 .093zM12.264 14.427v3.087h-3.528v-6.153h3.528z"
+                fill="#8a97a5"
+              />
+            </svg>
+            <div
+              data-pencil-name="Tab Label"
+              style='box-sizing: border-box; color: #8A97A5; font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 10.5px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+            >
+              Inicio
+            </div>
+          </div>
+          <div
+            data-pencil-name="Tab 2"
+            style="align-items: center; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 4px; height: fit-content; justify-content: flex-start; width: fit-content"
+          >
+            <svg
+              data-pencil-name="Tab Icon"
+              viewBox="0 0 21 21"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="package"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              style="box-sizing: border-box; flex-shrink: 0; height: 21px; overflow: visible; width: 21px"
+            >
+              <path
+                d="M9.977 .923q-.338 .087-.651 .231-.21 .107-3.245 1.85-3.036 1.744-3.164 1.826-.882 .589-1.112 1.615-.041 .169-.041 .738v3.317 3.215q0 .651 .041 .794 .107 .528 .4 .959 .292 .431 .733 .723 .277 .169 3.296 1.902 3.025 1.733 3.195 1.794 .292 .124 .522 .18 .236 .051 .559 .051 .328 0 .59-.061 .261-.067 .574-.231 .231-.108 3.189-1.794 2.963-1.692 3.174-1.841 .466-.292 .758-.723 .293-.431 .4-.959 .041-.143 .041-.794v-3.215-3.215q0-.651-.041-.794-.107-.487-.389-.928-.282-.441-.682-.713-.19-.123-3.235-1.866-3.046-1.743-3.276-1.851-.272-.123-.482-.174-.211-.057-.569-.057-.421 0-.585 .021zM10.838 2.707q.144 .067 2.948 1.661 2.805 1.595 2.805 1.615 0 .021-1.061 .62-1.062 .6-1.103 .6-.041 0-3.055-1.722-3.015-1.723-3.015-1.743 0-.021 .723-.431 .728-.41 .959-.533 .189-.108 .271-.129 .088-.02 .262 0 .179 .021 .266 .062zM9.618 6.491q3.046 1.743 3.035 1.753-.01 .01-1.061 .62-.672 .395-.882 .503-.21 .102-.261 .082-.051-.021-3.046-1.733-2.994-1.712-2.994-1.723 0-.01 1.072-.625 1.071-.62 1.071-.62zM6.573 9.259l3.066 1.743v3.507q0 3.507-.021 3.487l-2.876-1.636q-2.876-1.64-2.974-1.733-.092-.097-.179-.261l-.082-.169v-3.338q-.021-3.363 0-3.363 .02 0 3.066 1.763zM17.493 10.859v3.338l-.082 .169q-.087 .164-.184 .261-.093 .093-2.969 1.733l-2.876 1.636q-.021 .02-.021-3.487v-3.507l4.727-2.707q1.385-.779 1.405-.789 .021-.01 0 3.353z"
+                fill="#c9202e"
+              />
+            </svg>
+            <div
+              data-pencil-name="Tab Label"
+              style='box-sizing: border-box; color: #C9202E; font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 10.5px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+            >
+              Mis lotes
+            </div>
+          </div>
+          <div
+            data-pencil-name="Tab 3"
+            style="align-items: center; box-sizing: border-box; display: flex; flex-direction: column; flex-shrink: 0; gap: 4px; height: fit-content; justify-content: flex-start; width: fit-content"
+          >
+            <svg
+              data-pencil-name="Tab Icon"
+              viewBox="0 0 21 21"
+              preserveAspectRatio="xMidYMid meet"
+              data-icon-name="ticket"
+              data-icon-set="lucide"
+              xmlns="http://www.w3.org/2000/svg"
+              style="box-sizing: border-box; flex-shrink: 0; height: 21px; overflow: visible; width: 21px"
+            >
+              <path
+                d="M3.235 3.527q-.441 .041-.882 .252-.441 .21-.759 .569-.481 .482-.651 1.194-.041 .169-.051 .369-.01 .2-.01 1.021v1.133l.061 .169q.088 .143 .211 .272 .128 .123 .261 .179 .138 .051 .456 .072 .375 .041 .616 .159 .241 .113 .502 .379 .267 .262 .379 .544 .118 .282 .118 .682 0 .399-.169 .758-.102 .211-.359 .462-.251 .251-.512 .369-.262 .113-.662 .154-.251 0-.389 .066-.134 .062-.252 .18-.112 .113-.2 .256l-.061 .169v2.313l.061 .251q.108 .379 .272 .661 .169 .282 .441 .559 .277 .272 .559 .441 .282 .164 .661 .272l.251 .061h14.746l.251-.061q.379-.108 .661-.272 .282-.169 .554-.441 .277-.277 .441-.559 .169-.282 .277-.661l.061-.251v-2.313l-.061-.169q-.087-.143-.205-.256-.113-.118-.252-.18-.133-.066-.384-.066-.4-.041-.661-.154-.262-.118-.518-.369-.252-.251-.354-.462-.169-.359-.169-.758 0-.4 .113-.682 .117-.282 .379-.544 .267-.266 .508-.379 .24-.118 .615-.159 .318-.021 .451-.072 .138-.056 .261-.179 .129-.129 .216-.272l.061-.169v-2.313l-.061-.251q-.19-.692-.651-1.153-.672-.734-1.703-.841-.251-.021-7.223-.021-6.973 0-7.245 .041zM10.5 5.799q.021 .394 .031 .492 .01 .092 .061 .21 .057 .113 .159 .231 .108 .112 .231 .179 .231 .123 .513 .072 .287-.051 .497-.241 .169-.169 .22-.369 .052-.2 .052-.682v-.441l5.439 .02 .149 .062q.292 .149 .441 .441 .041 .108 .051 .205 .011 .092 .031 .533v.585l-.169 .066q-.964 .313-1.605 1.072-.641 .754-.81 1.764-.123 .712 .108 1.471 .23 .754 .712 1.343 .631 .692 1.554 1.005l.21 .087v.585q0 .4-.01 .518-.01 .112-.051 .2-.129 .251-.318 .394h-.021q-.123 .087-.231 .108-.189 .021-.712 .041h-4.768v-.441q0-.482-.052-.682-.051-.2-.22-.369-.21-.21-.538-.241-.323-.031-.564 .139-.241 .164-.328 .44-.041 .082-.052 .2-.01 .113-.01 .452v.502h-6.342q-.672-.02-.861-.041-.149-.021-.252-.087l-.041-.021q-.189-.143-.317-.394-.041-.088-.052-.2-.01-.118-.01-.518v-.585l.21-.087q.923-.313 1.554-1.025 .63-.718 .794-1.661 .17-.944-.164-1.851-.271-.754-.841-1.297-.563-.549-1.343-.8l-.21-.087v-.585q.021-.42 .031-.523 .01-.107 .051-.215 .169-.374 .569-.482 .128-.041 3.676-.041h3.548zM11.213 8.777q-.19 .021-.369 .159-.175 .134-.262 .323l-.061 .149v2.184l.061 .149q.067 .123 .169 .241 .108 .112 .21 .169 .108 .051 .252 .072 .359 .061 .651-.139 .297-.2 .359-.553 .041-.149 .041-1.031 0-.882-.041-1.031-.062-.353-.349-.553-.282-.2-.661-.139z"
+                fill="#8a97a5"
+              />
+            </svg>
+            <div
+              data-pencil-name="Tab Label"
+              style='box-sizing: border-box; color: #8A97A5; font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-size: 10.5px; font-style: normal; font-weight: 600; letter-spacing: 0px; line-height: normal; text-align: left; white-space: nowrap'
+            >
+              Mi bono
+            </div>
+          </div>
+        </div>
+        <div
+          data-pencil-name="Home Indicator Area"
+          style="align-items: center; box-sizing: border-box; display: flex; flex-direction: row; flex-shrink: 0; gap: 0px; height: 32px; justify-content: center; width: 100%"
+        >
+          <div
+            data-pencil-name="Home Indicator"
+            style="background-color: #0E1B26; border-radius: 3px; box-sizing: border-box; flex-shrink: 0; height: 5px; width: 134px"
+          ></div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

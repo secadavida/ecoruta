@@ -1,0 +1,54 @@
+/* BottomNav — barra única de tabs (REC / CIU). Solo móvil 390px. Solo tokens existentes. */
+
+.bn-bar {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 390px;
+  max-width: 100%;
+  background-color: #fff;
+  border-top: 1px solid #e6eaee;
+  padding: 12px 0 calc(10px + env(safe-area-inset-bottom, 0px));
+  box-sizing: content-box;
+  z-index: 50;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+.bn-row {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-around;
+  width: 100%;
+  padding: 0 26px;
+  box-sizing: border-box;
+}
+
+.bn-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  font-family: inherit;
+}
+
+.bn-icon {
+  width: 21px;
+  height: 21px;
+}
+
+.bn-label {
+  font-size: 10.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  color: #8a97a5;
+}
+
+.bn-tab-active .bn-label {
+  color: #c9202e;
+}

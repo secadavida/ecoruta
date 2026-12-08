@@ -1,0 +1,329 @@
+/* Hernando SMS — maqueta de celular básico. Solo móvil, sin navegación. */
+
+.hs-wrap {
+  background-color: #f4f6f8;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+.hs-screen {
+  align-items: flex-start;
+  background-color: #f4f6f8;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  height: 844px;
+  justify-content: flex-start;
+  overflow: hidden;
+  width: 390px;
+  max-width: 100%;
+}
+
+/* Status Bar */
+.hs-statusbar {
+  align-items: center;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  flex-shrink: 0;
+  height: 62px;
+  justify-content: space-between;
+  padding: 0 22px;
+  width: 100%;
+}
+
+.hs-statusbar__time {
+  box-sizing: border-box;
+  color: #17293d;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.hs-statusbar__icons {
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+}
+
+.hs-statusbar__bars {
+  align-items: flex-end;
+  display: flex;
+  flex-direction: row;
+  gap: 2px;
+  height: 12px;
+}
+
+.hs-statusbar__bars i {
+  background-color: #17293d;
+  border-radius: 1px;
+  display: block;
+  width: 3px;
+}
+
+.hs-statusbar__bars i:nth-child(1) { height: 5px; }
+.hs-statusbar__bars i:nth-child(2) { height: 8px; }
+.hs-statusbar__bars i:nth-child(3) { height: 10px; }
+.hs-statusbar__bars i:nth-child(4) { height: 12px; }
+
+.hs-statusbar__battery {
+  border: 1.5px solid #17293d;
+  border-radius: 4px;
+  box-sizing: border-box;
+  display: block;
+  height: 12px;
+  position: relative;
+  width: 24px;
+}
+
+.hs-statusbar__battery::after {
+  background-color: #17293d;
+  border-radius: 2px;
+  content: "";
+  inset: 2px 8px 2px 2px;
+  position: absolute;
+}
+
+/* Header */
+.hs-header {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 4px;
+  padding: 0 18px;
+  width: 100%;
+}
+
+.hs-eyebrow {
+  box-sizing: border-box;
+  color: #6e7e8e;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.9px;
+  margin: 0;
+}
+
+.hs-title {
+  box-sizing: border-box;
+  color: #17293d;
+  font-family: inherit;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+  margin: 0;
+}
+
+.hs-subtitle {
+  box-sizing: border-box;
+  color: #6e7e8e;
+  font-size: 13px;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Body */
+.hs-body {
+  align-items: flex-start;
+  box-sizing: border-box;
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  gap: 16px;
+  justify-content: flex-start;
+  overflow-y: auto;
+  padding: 12px 18px;
+  width: 100%;
+}
+
+/* SMS thread */
+.hs-thread {
+  background-color: #17293d;
+  border-radius: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 10px;
+  padding: 16px 14px;
+  width: 100%;
+}
+
+.hs-thread__head {
+  align-items: center;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.hs-thread__avatar {
+  align-items: center;
+  background-color: #2e9e5b;
+  border-radius: 50%;
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
+  font-size: 15px;
+  font-weight: 800;
+  height: 36px;
+  justify-content: center;
+  width: 36px;
+}
+
+.hs-thread__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.hs-thread__name {
+  color: #fff;
+  font-size: 14.5px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.hs-thread__info {
+  color: #9fb6cd;
+  font-size: 11.5px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.hs-sms {
+  background-color: #e4f0e8;
+  border-radius: 4px 16px 16px 16px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 14px;
+  width: 100%;
+}
+
+.hs-sms__tag {
+  box-sizing: border-box;
+  color: #1f6b43;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.hs-sms__text {
+  box-sizing: border-box;
+  color: #17293d;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.45;
+  margin: 0;
+}
+
+/* Receipt card */
+.hs-receipt {
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 10px #0b1a2b1f;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 12px;
+  padding: 18px 16px;
+  width: 100%;
+}
+
+.hs-receipt__edge {
+  background-image: linear-gradient(90deg, #d7dfe7 55%, transparent 45%);
+  background-size: 10px 1.5px;
+  background-repeat: repeat-x;
+  height: 1.5px;
+  width: 100%;
+}
+
+.hs-receipt__title {
+  box-sizing: border-box;
+  color: #17293d;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+  margin: 0;
+}
+
+.hs-receipt__rows {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  width: 100%;
+}
+
+.hs-receipt__row {
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.hs-receipt__label {
+  color: #6e7e8e;
+  font-size: 12.5px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.hs-receipt__value {
+  color: #17293d;
+  font-size: 13.5px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.hs-receipt__note {
+  background-color: #e4f0e8;
+  border-radius: 10px;
+  box-sizing: border-box;
+  color: #1f6b43;
+  font-size: 12.5px;
+  font-weight: 700;
+  margin: 0;
+  padding: 10px 12px;
+  text-align: center;
+}
+
+.hs-footnote {
+  box-sizing: border-box;
+  color: #6e7e8e;
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 1.5;
+  margin: 0;
+  width: 100%;
+}
+
+/* Home indicator */
+.hs-home {
+  align-items: center;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  flex-shrink: 0;
+  height: 26px;
+  justify-content: center;
+  width: 100%;
+}
+
+.hs-home__bar {
+  background-color: #0e1b26;
+  border-radius: 3px;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  height: 5px;
+  width: 134px;
+}

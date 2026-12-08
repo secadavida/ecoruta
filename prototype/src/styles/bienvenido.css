@@ -1,0 +1,526 @@
+/* Bienvenido a EcoRuta — port fiel del export Pencil (solo móvil, máx 430px) */
+
+.bv-screen {
+  align-items: flex-start;
+  background-color: #f4f6f8;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  height: 844px;
+  justify-content: flex-start;
+  margin: 0 auto;
+  max-width: 430px;
+  overflow: hidden;
+  width: 100%;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+/* — Status Bar 62px — */
+.bv-statusbar {
+  align-items: center;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  flex-shrink: 0;
+  gap: 0;
+  height: 62px;
+  justify-content: space-between;
+  padding: 0 22px;
+  width: 100%;
+}
+.bv-time {
+  box-sizing: border-box;
+  color: #17293d;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: normal;
+  text-align: left;
+  white-space: nowrap;
+}
+.bv-status-icons {
+  align-items: center;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  flex-shrink: 0;
+  gap: 5px;
+  height: fit-content;
+  justify-content: flex-start;
+  width: fit-content;
+}
+.bv-status-icons svg {
+  box-sizing: border-box;
+  flex-shrink: 0;
+  height: 17px;
+  overflow: visible;
+  width: 17px;
+}
+
+/* — Body — */
+.bv-body {
+  align-items: flex-start;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 0;
+  gap: 18px;
+  justify-content: flex-start;
+  padding: 12px 18px;
+  width: 100%;
+}
+
+/* — Brand Row — */
+.bv-brand-row {
+  align-items: center;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  flex-shrink: 0;
+  gap: 0;
+  height: fit-content;
+  justify-content: space-between;
+  width: 100%;
+}
+.bv-brand {
+  align-items: center;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  flex-shrink: 0;
+  gap: 10px;
+  height: fit-content;
+  justify-content: flex-start;
+  width: fit-content;
+}
+.bv-logo-mark {
+  align-items: center;
+  background-color: #c9202e;
+  border-radius: 12px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  flex-shrink: 0;
+  gap: 0;
+  height: 38px;
+  justify-content: center;
+  width: 38px;
+}
+.bv-logo-mark svg {
+  box-sizing: border-box;
+  flex-shrink: 0;
+  height: 22px;
+  overflow: visible;
+  width: 22px;
+}
+.bv-brand-name {
+  box-sizing: border-box;
+  color: #17293d;
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  line-height: normal;
+  text-align: left;
+  white-space: nowrap;
+}
+.bv-credit {
+  align-items: flex-end;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 0;
+  height: fit-content;
+  justify-content: flex-start;
+  width: fit-content;
+}
+.bv-credit-eyebrow {
+  box-sizing: border-box;
+  color: #6e7e8e;
+  font-size: 8.5px;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  line-height: normal;
+  text-align: left;
+  white-space: nowrap;
+}
+.bv-credit-name {
+  box-sizing: border-box;
+  color: #c9202e;
+  font-family: Caveat, system-ui, sans-serif;
+  font-size: 25px;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 25px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+/* — Hero Card 196px rx22 #D9E5F2 — */
+.bv-hero {
+  background-color: #d9e5f2;
+  border-radius: 22px;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  height: 196px;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+.bv-glow-left {
+  background-color: #e1ebf6;
+  border-radius: 50%;
+  box-sizing: border-box;
+  height: 172px;
+  left: -52px;
+  position: absolute;
+  top: 86px;
+  width: 172px;
+  z-index: 0;
+}
+.bv-glow-large {
+  background-color: #d0dff0;
+  border-radius: 50%;
+  box-sizing: border-box;
+  height: 262px;
+  left: 128px;
+  position: absolute;
+  top: -34px;
+  width: 262px;
+  z-index: 1;
+}
+.bv-glow-small {
+  background-color: #e4edf8;
+  border-radius: 50%;
+  box-sizing: border-box;
+  height: 170px;
+  left: 176px;
+  position: absolute;
+  top: 16px;
+  width: 170px;
+  z-index: 2;
+}
+.bv-bottle {
+  box-sizing: border-box;
+  height: 158px;
+  left: 156px;
+  overflow: visible;
+  position: absolute;
+  top: 20px;
+  width: 94px;
+  z-index: 3;
+}
+.bv-badge {
+  align-items: center;
+  background-color: #1c6b4b;
+  border-radius: 29px;
+  box-shadow: 0 4px 10px #123a2a33;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  gap: 0;
+  height: 58px;
+  justify-content: center;
+  left: 174px;
+  position: absolute;
+  top: 90px;
+  width: 58px;
+  z-index: 5;
+}
+.bv-badge svg {
+  box-sizing: border-box;
+  flex-shrink: 0;
+  height: 29px;
+  overflow: visible;
+  width: 29px;
+}
+.bv-hero-pill {
+  align-items: center;
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 2px 10px #0b1a2b1f;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
+  height: fit-content;
+  justify-content: flex-start;
+  left: 14px;
+  padding: 7px 12px;
+  position: absolute;
+  top: 14px;
+  width: fit-content;
+  z-index: 6;
+}
+.bv-hero-pill svg {
+  box-sizing: border-box;
+  flex-shrink: 0;
+  height: 11px;
+  overflow: visible;
+  width: 11px;
+}
+.bv-hero-pill-label {
+  box-sizing: border-box;
+  color: #16324e;
+  font-size: 9px;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  line-height: normal;
+  text-align: left;
+  white-space: nowrap;
+}
+.bv-pet-tag {
+  align-items: center;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  gap: 4px;
+  height: fit-content;
+  justify-content: flex-start;
+  left: 286px;
+  position: absolute;
+  top: 152px;
+  width: fit-content;
+  z-index: 7;
+}
+.bv-pet-tag-label {
+  box-sizing: border-box;
+  color: #16324e;
+  font-size: 12.5px;
+  font-style: normal;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  line-height: normal;
+  text-align: left;
+  white-space: nowrap;
+}
+.bv-pet-tag svg {
+  box-sizing: border-box;
+  flex-shrink: 0;
+  height: 12px;
+  overflow: visible;
+  width: 12px;
+}
+
+/* — Welcome heading — */
+.bv-heading {
+  align-items: flex-start;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 8px;
+  height: fit-content;
+  justify-content: flex-start;
+  width: 100%;
+}
+.bv-title {
+  box-sizing: border-box;
+  color: #17293d;
+  font-size: 29px;
+  font-style: normal;
+  font-weight: 800;
+  letter-spacing: -0.9px;
+  line-height: normal;
+  text-align: left;
+  white-space: nowrap;
+}
+.bv-subtitle {
+  box-sizing: border-box;
+  color: #5c6e80;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 20px;
+  text-align: left;
+  width: 100%;
+}
+
+/* — Role options — */
+.bv-roles {
+  align-items: flex-start;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 12px;
+  height: fit-content;
+  justify-content: flex-start;
+  width: 100%;
+}
+.bv-role {
+  align-items: center;
+  background-color: #fff;
+  border-radius: 18px;
+  box-shadow: 0 2px 10px #0b1a2b1f;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  flex-shrink: 0;
+  gap: 14px;
+  height: fit-content;
+  justify-content: flex-start;
+  padding: 16px;
+  text-decoration: none;
+  width: 100%;
+}
+.bv-role-icon-box {
+  align-items: center;
+  border-radius: 16px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  flex-shrink: 0;
+  gap: 0;
+  height: 54px;
+  justify-content: center;
+  width: 54px;
+}
+.bv-role-icon-box--gray {
+  background-color: #e9eef6;
+}
+.bv-role-icon-box--green {
+  background-color: #e4f0e8;
+}
+.bv-role-icon-box svg {
+  box-sizing: border-box;
+  flex-shrink: 0;
+  height: 26px;
+  overflow: visible;
+  width: 26px;
+}
+.bv-role-text {
+  align-items: flex-start;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 0;
+  gap: 3px;
+  height: fit-content;
+  justify-content: flex-start;
+}
+.bv-role-name {
+  box-sizing: border-box;
+  color: #17293d;
+  font-size: 17.5px;
+  font-style: normal;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+  line-height: normal;
+  text-align: left;
+  white-space: nowrap;
+}
+.bv-role-detail {
+  box-sizing: border-box;
+  color: #6e7e8e;
+  font-size: 12.5px;
+  font-style: normal;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: normal;
+  text-align: left;
+  white-space: nowrap;
+}
+.bv-role svg.bv-chevron {
+  box-sizing: border-box;
+  flex-shrink: 0;
+  height: 20px;
+  overflow: visible;
+  width: 20px;
+}
+
+/* — Footer — */
+.bv-spacer {
+  align-items: flex-start;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  flex: 1 1 0;
+  gap: 0;
+  justify-content: flex-start;
+  width: 100%;
+}
+.bv-online-wrap {
+  align-items: flex-start;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  flex-shrink: 0;
+  gap: 0;
+  height: fit-content;
+  justify-content: center;
+  width: 100%;
+}
+.bv-online-pill {
+  align-items: center;
+  background-color: #e2efe3;
+  border-radius: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  flex-shrink: 0;
+  gap: 7px;
+  height: fit-content;
+  justify-content: flex-start;
+  padding: 7px 14px;
+  width: fit-content;
+}
+.bv-online-dot {
+  background-color: #2e9e5b;
+  border-radius: 50%;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  height: 8px;
+  width: 8px;
+}
+.bv-online-label {
+  box-sizing: border-box;
+  color: #1f6b43;
+  font-size: 11.5px;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: normal;
+  text-align: left;
+  white-space: nowrap;
+}
+.bv-footer-note {
+  box-sizing: border-box;
+  color: #7e8b99;
+  font-size: 11.5px;
+  font-style: normal;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: normal;
+  text-align: center;
+  width: 100%;
+}
+
+/* — Home Indicator — */
+.bv-home {
+  align-items: center;
+  background-color: #f4f6f8;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  flex-shrink: 0;
+  gap: 0;
+  height: 26px;
+  justify-content: center;
+  width: 100%;
+}
+.bv-home-bar {
+  background-color: #0e1b26;
+  border-radius: 3px;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  height: 5px;
+  width: 134px;
+}

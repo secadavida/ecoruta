@@ -1,0 +1,523 @@
+/* Nuevo Lote — port 1:1 del export "Nuevo Lote-export.html". Solo móvil (390px). */
+
+.nl-screen {
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  background-color: #f4f6f8;
+  color: #17293d;
+  width: 390px;
+  max-width: 100%;
+  min-height: 844px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.nl-screen *,
+.nl-screen *::before,
+.nl-screen *::after {
+  box-sizing: border-box;
+}
+
+/* Status Bar */
+.nl-statusbar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  height: 62px;
+  padding: 0 22px;
+  flex-shrink: 0;
+}
+
+.nl-time {
+  font-size: 15px;
+  font-weight: 700;
+  color: #17293d;
+}
+
+.nl-status-icons {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 5px;
+}
+
+.nl-icon {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
+/* Offline Banner */
+.nl-offline {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 32px;
+  width: 100%;
+  background-color: #e5eaf1;
+  flex-shrink: 0;
+}
+
+.nl-offline-icon {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+}
+
+.nl-offline-text {
+  font-size: 11.5px;
+  font-weight: 500;
+  color: #44586b;
+  white-space: nowrap;
+}
+
+/* Header */
+.nl-header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  padding: 0 18px;
+  flex-shrink: 0;
+}
+
+.nl-back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 22px;
+  background-color: #fff;
+  box-shadow: 0 2px 10px #0b1a2b1f;
+  cursor: pointer;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.nl-back-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.nl-titleblock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1px;
+  flex: 1 1 0;
+}
+
+.nl-eyebrow {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.9px;
+  color: #6e7e8e;
+}
+
+.nl-title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+  color: #17293d;
+  white-space: nowrap;
+}
+
+.nl-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 19px;
+  background-color: #e9eef6;
+  flex-shrink: 0;
+}
+
+.nl-avatar-icon {
+  width: 19px;
+  height: 19px;
+}
+
+/* Body */
+.nl-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 30px;
+  padding: 16px 18px 14px;
+  width: 100%;
+  flex: 1 1 0;
+}
+
+/* Steps */
+.nl-steps {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+}
+
+.nl-step-labels {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.nl-step-active {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  color: #16324e;
+  white-space: nowrap;
+}
+
+.nl-step-next {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  color: #8a97a5;
+  white-space: nowrap;
+}
+
+.nl-progress {
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
+  width: 100%;
+}
+
+.nl-progress-done {
+  flex: 1 1 0;
+  height: 4px;
+  border-radius: 2px;
+  background-color: #16324e;
+}
+
+.nl-progress-rest {
+  flex: 1 1 0;
+  height: 4px;
+  border-radius: 2px;
+  background-color: #dde3ea;
+}
+
+/* Lot Form card */
+.nl-card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 100%;
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 2px 10px #0b1a2b1f;
+  padding: 20px 18px;
+}
+
+.nl-product {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.nl-product-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background-color: #e4f0e8;
+  flex-shrink: 0;
+}
+
+.nl-product-svg {
+  width: 22px;
+  height: 22px;
+}
+
+.nl-product-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  flex: 1 1 0;
+}
+
+.nl-product-name {
+  font-size: 16.5px;
+  font-weight: 800;
+  letter-spacing: -0.2px;
+  color: #17293d;
+  white-space: nowrap;
+}
+
+.nl-product-detail {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #6e7e8e;
+  white-space: nowrap;
+}
+
+/* Fields */
+.nl-field {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 7px;
+  width: 100%;
+}
+
+.nl-label {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #34495a;
+  white-space: nowrap;
+}
+
+.nl-weight-input {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 64px;
+  background-color: #f1f4f8;
+  border-radius: 12px;
+  outline: 1px solid #e7ebf0;
+  outline-offset: -0.5px;
+  padding: 0 16px;
+}
+
+.nl-weight-value {
+  border: none;
+  background: transparent;
+  outline: none;
+  width: 100%;
+  font-family: inherit;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: #17293d;
+  padding: 0;
+}
+
+.nl-weight-unit {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #8a97a5;
+}
+
+.nl-origin-select {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  height: 50px;
+  background-color: #f1f4f8;
+  border-radius: 12px;
+  padding: 0 14px;
+}
+
+.nl-origin-icon {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}
+
+.nl-origin-value {
+  border: none;
+  background: transparent;
+  outline: none;
+  flex: 1 1 0;
+  width: 100%;
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #17293d;
+  appearance: none;
+  -webkit-appearance: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.nl-origin-chevron {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  pointer-events: none;
+}
+
+/* Scan */
+.nl-scan {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+}
+
+.nl-scan-btn {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  height: 52px;
+  border: none;
+  border-radius: 12px;
+  background-color: #16324e;
+  cursor: pointer;
+  padding: 0;
+  font-family: inherit;
+}
+
+.nl-scan-icon {
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+}
+
+.nl-scan-label {
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.nl-scan-hint {
+  margin: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: #7e8b99;
+}
+
+.nl-saved {
+  margin: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #2e7d5b;
+}
+
+/* Offline note */
+.nl-note {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+  background-color: #e9eff7;
+  border-radius: 14px;
+  padding: 16px 14px;
+}
+
+.nl-note-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.nl-note-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  flex: 1 1 0;
+}
+
+.nl-note-title {
+  font-size: 12.5px;
+  font-weight: 800;
+  letter-spacing: -0.1px;
+  color: #16324e;
+  white-space: nowrap;
+}
+
+.nl-note-body {
+  font-size: 11.5px;
+  font-weight: 500;
+  line-height: 16px;
+  color: #55677a;
+  width: 100%;
+}
+
+/* Tab Bar */
+.nl-tabs {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 390px;
+  max-width: 100%;
+  height: 81.5px;
+  background-color: #fff;
+  border-top: 1px solid #e6eaee;
+  padding: 12px 0 0;
+  margin-top: -0.5px;
+  flex-shrink: 0;
+  box-sizing: content-box;
+}
+
+.nl-tab-list {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-around;
+  width: 100%;
+  padding: 0 26px;
+}
+
+.nl-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.nl-tab-icon {
+  width: 21px;
+  height: 21px;
+}
+
+.nl-tab-label {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: #8a97a5;
+  white-space: nowrap;
+}
+
+.nl-tab-label-active {
+  color: #c9202e;
+}
+
+.nl-home-area {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 32px;
+}
+
+.nl-home-indicator {
+  width: 134px;
+  height: 5px;
+  border-radius: 3px;
+  background-color: #0e1b26;
+}

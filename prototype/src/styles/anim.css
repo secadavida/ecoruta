@@ -1,0 +1,122 @@
+/* EcoRuta — sistema global de animaciones premium (solo móvil 390px).
+   Solo tokens existentes (index.css: --eco-*, --shadow, --border, etc.).
+   Solo opacity/transform (sin cambios de layout). Duraciones <= 0.5s. */
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideLeft {
+  from { opacity: 0; transform: translateX(24px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes shimmer {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}
+
+@keyframes popIn {
+  0% { opacity: 0; transform: scale(0.8); }
+  70% { opacity: 1; transform: scale(1.04); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes floatY {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+/* Entrada de página: aplicar una vez al contenedor de cada vista. */
+.page-enter {
+  animation: fadeUp 0.35s ease-out both;
+}
+
+/* Revelado con stagger manual: <div class="reveal" style="--d:.08s">. */
+.reveal {
+  opacity: 0;
+  animation: fadeUp 0.5s ease-out forwards;
+  animation-delay: var(--d, 0s);
+}
+
+/* Revelado por scroll (controlado por useReveal + IntersectionObserver).
+   Estado inicial oculto; visible al añadir clase `in`. */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(14px);
+  transition:
+    opacity 0.5s ease-out,
+    transform 0.5s ease-out;
+  transition-delay: var(--d, 0s);
+}
+
+.reveal-on-scroll.in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Feedback táctil en botones. */
+.btn-press {
+  transition: transform 0.15s ease;
+}
+
+.btn-press:active {
+  transform: scale(0.97);
+}
+
+/* Feedback táctil en cards (igual + sombra con token existente). */
+.card-tap {
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.card-tap:active {
+  transform: scale(0.97);
+  box-shadow: var(--shadow);
+}
+
+/* Skeleton de carga con gradiente animado (solo tokens existentes). */
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--eco-bg) 25%,
+    var(--eco-card) 50%,
+    var(--eco-bg) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1s linear infinite;
+  border-radius: 8px;
+}
+
+/* Stagger manual: el contenedor no reparte delays.
+   Cada hijo define su propio retardo: <div class="stagger"><div class="reveal" style="--d:.05s">… */
+.stagger > * {
+  animation-delay: var(--d, 0s);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .reveal,
+  .reveal-on-scroll {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

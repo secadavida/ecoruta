@@ -1,0 +1,410 @@
+/* Ruta del día (Carlos) — guía: nuevo-lote.css + bienvenido.css. Solo móvil (390px). */
+
+.rc-screen {
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  background-color: #f4f6f8;
+  color: #17293d;
+  width: 390px;
+  max-width: 100%;
+  min-height: 844px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.rc-screen *,
+.rc-screen *::before,
+.rc-screen *::after {
+  box-sizing: border-box;
+}
+
+/* Status Bar */
+.rc-statusbar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  height: 62px;
+  padding: 0 22px;
+  flex-shrink: 0;
+}
+
+.rc-time {
+  font-size: 15px;
+  font-weight: 700;
+  color: #17293d;
+}
+
+.rc-status-icons {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 5px;
+}
+
+.rc-icon {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
+/* Header */
+.rc-header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  padding: 0 18px;
+  flex-shrink: 0;
+}
+
+.rc-titleblock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1px;
+  flex: 1 1 0;
+}
+
+.rc-eyebrow {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.9px;
+  color: #6e7e8e;
+}
+
+.rc-title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+  color: #17293d;
+  white-space: nowrap;
+}
+
+.rc-subtitle {
+  margin: 2px 0 0;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #6e7e8e;
+}
+
+.rc-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 19px;
+  background-color: #e9eef6;
+  flex-shrink: 0;
+}
+
+.rc-avatar-icon {
+  width: 19px;
+  height: 19px;
+}
+
+/* Body */
+.rc-body {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 14px;
+  padding: 16px 18px 14px;
+  width: 100%;
+  flex: 1 1 0;
+}
+
+.rc-card {
+  width: 100%;
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 2px 10px #0b1a2b1f;
+  padding: 18px;
+}
+
+/* Capacidad */
+.rc-capacity {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.rc-capacity-top {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+}
+
+.rc-capacity-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background-color: #e9eef6;
+  flex-shrink: 0;
+}
+
+.rc-capacity-svg {
+  width: 24px;
+  height: 24px;
+}
+
+.rc-capacity-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1 1 0;
+}
+
+.rc-capacity-label {
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: -0.2px;
+  color: #17293d;
+}
+
+.rc-capacity-value {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #34495a;
+}
+
+.rc-bar {
+  width: 100%;
+  height: 10px;
+  border-radius: 6px;
+  background-color: #e7ebf0;
+  overflow: hidden;
+}
+
+.rc-bar-fill {
+  height: 100%;
+  border-radius: 6px;
+  background-color: #c9202e;
+  transition: width 0.25s ease;
+}
+
+.rc-capacity-pct {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #6e7e8e;
+  text-align: right;
+}
+
+/* Paradas */
+.rc-stops {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 18px 14px 14px;
+}
+
+.rc-stops-head {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4px;
+}
+
+.rc-stops-title {
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: -0.2px;
+  color: #17293d;
+}
+
+.rc-stops-count {
+  font-size: 12px;
+  font-weight: 700;
+  color: #c9202e;
+  background-color: #fbe9eb;
+  border-radius: 12px;
+  padding: 3px 10px;
+}
+
+.rc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rc-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  background-color: #f1f4f8;
+  border-radius: 14px;
+  padding: 12px;
+  outline: 1px solid #e7ebf0;
+  outline-offset: -0.5px;
+}
+
+.rc-row.is-loaded {
+  background-color: #e4f0e8;
+  outline-color: #bcd9c6;
+}
+
+.rc-row-order {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 14px;
+  background-color: #17293d;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.rc-row.is-loaded .rc-row-order {
+  background-color: #1c6b4b;
+}
+
+.rc-row-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.rc-row-name {
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: -0.2px;
+  color: #17293d;
+}
+
+.rc-row-meta {
+  font-size: 12px;
+  font-weight: 500;
+  color: #6e7e8e;
+}
+
+.rc-scan {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  border: 1.5px solid #c9202e;
+  border-radius: 10px;
+  background-color: #fff;
+  color: #c9202e;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  padding: 10px 12px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.rc-scan.is-done {
+  border-color: #1c6b4b;
+  background-color: #1c6b4b;
+  color: #fff;
+}
+
+.rc-scan-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+/* Aviso ETA */
+.rc-notice {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  background-color: #e9eff7;
+  border-radius: 14px;
+  padding: 14px;
+  margin: 0;
+}
+
+.rc-notice-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.rc-notice-text {
+  margin: 0;
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 17px;
+  color: #16324e;
+}
+
+/* Entregar */
+.rc-deliver {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 52px;
+  border: none;
+  border-radius: 12px;
+  background-color: #c9202e;
+  color: #fff;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  padding: 14px;
+}
+
+.rc-deliver-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.rc-remision {
+  margin: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+  color: #1c6b4b;
+  background-color: #e4f0e8;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+/* Home indicator */
+.rc-home-area {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 32px;
+  flex-shrink: 0;
+}
+
+.rc-home-indicator {
+  width: 134px;
+  height: 5px;
+  border-radius: 3px;
+  background-color: #0e1b26;
+}
